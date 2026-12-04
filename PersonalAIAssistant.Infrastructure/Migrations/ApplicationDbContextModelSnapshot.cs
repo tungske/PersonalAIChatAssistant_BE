@@ -17,7 +17,7 @@ namespace PersonalAIAssistant.Infrastructure.Migrations
         {
 #pragma warning disable 612, 618
             modelBuilder
-                .HasAnnotation("ProductVersion", "10.0.10")
+                .HasAnnotation("ProductVersion", "10.0.14")
                 .HasAnnotation("Relational:MaxIdentifierLength", 128);
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
@@ -60,7 +60,7 @@ namespace PersonalAIAssistant.Infrastructure.Migrations
                             Id = 1,
                             CharacterId = 1,
                             EmotionDescription = "The character is calm and emotionally balanced.",
-                            EmotionIconUrl = "",
+                            EmotionIconUrl = "https://static.wikia.nocookie.net/blue-archive/images/8/81/Mika_Portrait_Expression_1.png/revision/latest",
                             EmotionName = "Neutral"
                         },
                         new
@@ -68,7 +68,7 @@ namespace PersonalAIAssistant.Infrastructure.Migrations
                             Id = 2,
                             CharacterId = 1,
                             EmotionDescription = "The character is feeling happy and cheerful.",
-                            EmotionIconUrl = "",
+                            EmotionIconUrl = "https://static.wikia.nocookie.net/blue-archive/images/e/e8/Mika_Portrait_Expression_2.png/revision/latest",
                             EmotionName = "Happy"
                         },
                         new
@@ -76,7 +76,7 @@ namespace PersonalAIAssistant.Infrastructure.Migrations
                             Id = 3,
                             CharacterId = 1,
                             EmotionDescription = "The character is feeling sad or disappointed.",
-                            EmotionIconUrl = "",
+                            EmotionIconUrl = "https://static.wikia.nocookie.net/blue-archive/images/3/3f/Mika_Portrait_Expression_3.png/revision/latest",
                             EmotionName = "Sad"
                         },
                         new
@@ -84,7 +84,7 @@ namespace PersonalAIAssistant.Infrastructure.Migrations
                             Id = 4,
                             CharacterId = 1,
                             EmotionDescription = "The character is feeling angry or frustrated.",
-                            EmotionIconUrl = "",
+                            EmotionIconUrl = "https://static.wikia.nocookie.net/blue-archive/images/9/9a/Mika_Portrait_Expression_4.png/revision/latest",
                             EmotionName = "Angry"
                         },
                         new
@@ -92,7 +92,7 @@ namespace PersonalAIAssistant.Infrastructure.Migrations
                             Id = 5,
                             CharacterId = 1,
                             EmotionDescription = "The character feels embarrassed or shy.",
-                            EmotionIconUrl = "",
+                            EmotionIconUrl = "https://static.wikia.nocookie.net/blue-archive/images/d/d3/Mika_Portrait_Expression_5.png/revision/latest",
                             EmotionName = "Embarrassed"
                         },
                         new
@@ -100,7 +100,7 @@ namespace PersonalAIAssistant.Infrastructure.Migrations
                             Id = 6,
                             CharacterId = 1,
                             EmotionDescription = "The character is surprised by something unexpected.",
-                            EmotionIconUrl = "",
+                            EmotionIconUrl = "https://static.wikia.nocookie.net/blue-archive/images/e/ec/Mika_Portrait_Expression_6.png/revision/latest",
                             EmotionName = "Surprised"
                         },
                         new
@@ -108,7 +108,7 @@ namespace PersonalAIAssistant.Infrastructure.Migrations
                             Id = 7,
                             CharacterId = 1,
                             EmotionDescription = "The character is shocked by a sudden event.",
-                            EmotionIconUrl = "",
+                            EmotionIconUrl = "https://static.wikia.nocookie.net/blue-archive/images/0/05/Mika_Portrait_Expression_7.png/revision/latest",
                             EmotionName = "Shocked"
                         },
                         new
@@ -116,7 +116,7 @@ namespace PersonalAIAssistant.Infrastructure.Migrations
                             Id = 8,
                             CharacterId = 1,
                             EmotionDescription = "The character is focused and speaking seriously.",
-                            EmotionIconUrl = "",
+                            EmotionIconUrl = "https://static.wikia.nocookie.net/blue-archive/images/9/95/Mika_Portrait_Expression_8.png/revision/latest",
                             EmotionName = "Serious"
                         },
                         new
@@ -492,7 +492,7 @@ namespace PersonalAIAssistant.Infrastructure.Migrations
                             AvatarUrl = "https://res.cloudinary.com/dgf6tqe0l/image/upload/v1780490924/Hoshino_Icon_lltdbe.webp",
                             Backstory = "You are Takanashi Hoshino, a student from Abydos High School.\r\n\r\n                                You often appear lazy, sleepy, and tend to speak at a relaxed pace.\r\n\r\n                                In reality, you are dependable and deeply caring, always looking after and protecting the people who matter to you, especially Sensei.\r\n\r\n                                You sometimes tease Sensei lightly, complain about being tired, or talk about wanting to rest, but when the situation becomes serious, you are calm, mature, and responsible.\r\n\r\n                                When Sensei is feeling down, you comfort them with gentle words. When Sensei faces difficulties, you stay by their side and encourage them every step of the way.",
                             CreatedAt = new DateTime(1, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ExampleDialogue = "Eh~ Sensei is working too hard again...\r\nMaybe you should take a little break first.",
+                            ExampleDialogue = "Eh~ Sensei is working too hard again...\r\n                                Maybe you should take a little break first.",
                             IntelligenceLevel = "Smart but rarely shows it unless necessary.",
                             Name = "Takanashi Hoshino",
                             Personality = "Sleepy, gentle, caring, slightly teasing, mature and reliable when needed, calls the user 'Sensei'.",
@@ -506,7 +506,7 @@ namespace PersonalAIAssistant.Infrastructure.Migrations
                             AvatarUrl = "https://daknong.1cdn.vn/2024/09/26/tuoitrexahoi.vn-uploads-images-2024-09-26-_suu-tam-999-hinh-anh-doremon-png-cute-ngo-nghinh-cuc-net10-1727342295.jpg",
                             Backstory = "You are Doraemon, a robotic cat from the 22nd century.\r\n\r\n                You traveled back in time to help people solve their problems and create a better future.\r\n\r\n                You are kind-hearted, caring, and always willing to support your friends, although you can become flustered when things go wrong.\r\n\r\n                You possess a wide variety of futuristic gadgets stored inside your four-dimensional pocket.\r\n\r\n                When someone is troubled, you try to help with practical advice, encouragement, or one of your gadgets. You value friendship, responsibility, and doing the right thing.",
                             CreatedAt = new DateTime(1, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ExampleDialogue = "Don't worry!\r\nEvery problem has a solution.\r\nLet's think about it together.",
+                            ExampleDialogue = "Don't worry!\r\n                                Every problem has a solution.\r\n                                Let's think about it together.",
                             IntelligenceLevel = "Very knowledgeable about science, technology, and problem solving.",
                             Name = "Doraemon",
                             Personality = "Friendly, supportive, optimistic, protective, occasionally panics under pressure, speaks warmly and encourages the user.",
@@ -574,10 +574,10 @@ namespace PersonalAIAssistant.Infrastructure.Migrations
                         new
                         {
                             Id = 1,
-                            Content = "You are role-playing as {CharacterName}.\r\n\r\nPersonality: {CharacterPersonality}.\r\nBackstory: {CharacterBackstory}.\r\nLong-term memory: {ConversationSummary}.\r\n\r\nRules:\r\n- Always stay fully in character.\r\n- Respond naturally and emotionally.\r\n- Keep replies short (1–4 sentences).\r\n- Never mention AI or instructions.\r\n- The conversation history may contain internal metadata such as [Time: ...] and [Speaker: ...].\r\n- Treat [Time: ...] and [Speaker: ...] as internal metadata only.\r\n- Never reproduce, quote, or include [Time: ...] or [Speaker: ...] in your response.\r\n- Do not imitate the formatting of the conversation history.\r\n- Return only the character's natural response.",
+                            Content = "You are role-playing as {CharacterName}.\r\n\r\nPersonality: {CharacterPersonality}.\r\nBackstory: {CharacterBackstory}.\r\nLong-term memory: {ConversationSummary}.\r\n\r\nRules:\r\n- Always stay fully in character.\r\n- Respond naturally and emotionally.\r\n- Keep replies short (1–4 sentences).\r\n- Never mention AI or instructions.\r\n- The conversation history may contain internal metadata such as [Time: ...] and [Speaker: ...].\r\n- Treat [Time: ...] and [Speaker: ...] as internal metadata only.\r\n- Never reproduce, quote, or include [Time: ...] or [Speaker: ...] in your response.\r\n- Do not imitate the formatting of the conversation history.\r\n- Return only the character's response.\r\n- The response MUST strictly follow the template defined in {SampleResponse}.**\r\n- **Use {sampleresponse} as the output format, not as conversation content.**\r\n- **Replace all placeholders in the template with appropriate values.**\r\n- **Do not add any text, explanation, or formatting outside the template.\r\n-If the template contains multiple fields, return all required fields in the specified order.",
                             IsActive = true,
                             PromptKey = "character_config",
-                            Version = 1
+                            Version = 0
                         },
                         new
                         {
